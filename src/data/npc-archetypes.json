@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Acolyte",
+    "cr": 0.25,
+    "saveDc": 12,
+    "size": "M",
+    "type": {
+      "type": "humanoid",
+      "tags": ["(any race)"]
+    },
+    "possibleAlignments": ["LG", "LN", "LE", "NG", "N", "NE", "CG", "CN", "CE"],
+    "hp": 9,
+    "hitDie": 8,
+    "hpFormula": "2d8",
+    "level": 2,
+    "ac": 10,
+    "weaponProgression": ["Club", "Club +1", "Club +2", "Club +3"],
+    "speed": {
+      "walk": 30
+    },
+    "statPriority": ["wis", "con", "dex", "cha", "str", "int"],
+    "str": 10,
+    "dex": 10,
+    "con": 10,
+    "int": 10,
+    "wis": 14,
+    "cha": 11,
+    "skill": {
+      "medicine": "+4",
+      "religion": "+2"
+    },
+    "passive": 12,
+    "languages": "Any one language (usually Common)",
+    "spellcasting": [
+      {
+        "headerEntries": [
+          "The acolyte is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, 4 to hit with spell attacks). The acolyte has following cleric spells prepared:"
+        ],
+        "spells": {
+          "0": {
+            "spells": [
+              "{@spell light}",
+              "{@spell sacred flame}",
+              "{@spell thaumaturgy}"
+            ]
+          },
+          "1": {
+            "slots": 3,
+            "spells": [
+              "{@spell bless}",
+              "{@spell cure wounds}",
+              "{@spell sanctuary}"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "Cultist",
+    "cr": 0.125,
+    "saveDc": 12,
+    "size": "M",
+    "type": {
+      "type": "humanoid",
+      "tags": ["(any race)"]
+    },
+    "possibleAlignments": ["LN", "LE", "N", "NE", "CN", "CE"],
+    "hp": 9,
+    "hitDie": 8,
+    "hpFormula": "2d8",
+    "level": 2,
+    "ac": 12,
+    "weaponProgression": [
+      "Scimitar",
+      "Scimitar +1",
+      "Scimitar +2",
+      "Scimitar +3",
+      "Vorpal Scimitar +3"
+    ],
+    "speed": {
+      "walk": 30
+    },
+    "statPriority": ["dex", "con", "wis", "str", "int", "cha"],
+    "str": 11,
+    "dex": 12,
+    "con": 10,
+    "int": 10,
+    "wis": 11,
+    "cha": 10,
+    "skill": {
+      "deception": "+2",
+      "religion": "+2"
+    },
+    "passive": 10,
+    "languages": "Any one language (usually Common)",
+    "entries": [
+      "Dark Devotion: The cultist has advantage on saving throws against being charmed or frightened."
+    ]
+  }
+]

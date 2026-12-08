@@ -1,0 +1,113 @@
+{
+  "weapons": [
+    {
+      "name": "Unarmed",
+      "range1": 5,
+      "weaponCategory": "None",
+      "dmg1": "0d0",
+      "dmg2": "0d0",
+      "dmgType": "Bludgeoning",
+      "property": ["V"],
+      "dmgBonus": 1
+    },
+    {
+      "name": "Longsword",
+      "range1": 5,
+      "weaponCategory": "Martial",
+      "dmg1": "1d8",
+      "dmg2": "1d10",
+      "dmgType": "Slashing",
+      "property": ["V"]
+    },
+    {
+      "name": "Club",
+      "range1": 5,
+      "weaponCategory": "Simple",
+      "dmg1": "1d4",
+      "dmgType": "Bludgeoning",
+      "property": ["L"]
+    },
+    {
+      "name": "Club +1",
+      "range1": 5,
+      "weaponCategory": "Simple",
+      "dmg1": "1d4",
+      "dmgType": "Bludgeoning",
+      "property": ["L"],
+      "dmgBonus": 1,
+      "toHitBonus": 1
+    },
+    {
+      "name": "Club +2",
+      "range1": 5,
+      "weaponCategory": "Simple",
+      "dmg1": "1d4",
+      "dmgType": "Bludgeoning",
+      "property": ["L"],
+      "dmgBonus": 2,
+      "toHitBonus": 2
+    },
+    {
+      "name": "Club +3",
+      "range1": 5,
+      "weaponCategory": "Simple",
+      "dmg1": "1d4",
+      "dmgType": "Bludgeoning",
+      "property": ["L"],
+      "dmgBonus": 3,
+      "toHitBonus": 3
+    },
+    {
+      "name": "Scimitar",
+      "range1": 5,
+      "weaponCategory": "Martial",
+      "dmg1": "1d6",
+      "dmgType": "Slashing",
+      "property": ["F", "L"]
+    },
+    {
+      "name": "Scimitar +1",
+      "range1": 5,
+      "weaponCategory": "Martial",
+      "dmg1": "1d6",
+      "dmgType": "Slashing",
+      "property": ["F", "L"],
+      "dmgBonus": 1,
+      "toHitBonus": 1
+    },
+    {
+      "name": "Scimitar +2",
+      "range1": 5,
+      "weaponCategory": "Martial",
+      "dmg1": "1d6",
+      "dmgType": "Slashing",
+      "property": ["F", "L"],
+      "dmgBonus": 2,
+      "toHitBonus": 2
+    },
+    {
+      "name": "Scimitar +3",
+      "range1": 5,
+      "weaponCategory": "Martial",
+      "dmg1": "1d6",
+      "dmgType": "Slashing",
+      "property": ["F", "L"],
+      "dmgBonus": 3,
+      "toHitBonus": 3
+    },
+    {
+      "name": "Vorpal Scimitar +3",
+      "range1": 5,
+      "weaponCategory": "Martial",
+      "dmg1": "1d6",
+      "dmgType": "Slashing",
+      "property": ["F", "L"],
+      "dmgBonus": 6,
+      "toHitBonus": 6,
+      "entries": [
+        "Vorpal. You gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, the weapon ignores resistance to slashing damage.",
+        "When you attack a creature that has at least one head with this weapon and roll a 20 on the attack roll, you cut off one of the creature's heads. The creature dies if it can't survive without the lost head. A creature is immune to this effect if it is immune to slashing damage, doesn't have or need a head, has legendary actions, or the DM decides that the creature is too big for its head to be cut off with this weapon. Such a creature instead takes an extra 6d8 slashing damage from the hit."
+      ]
+    }
+  ]
+}
