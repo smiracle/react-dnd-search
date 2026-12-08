@@ -2,9 +2,7 @@
 
 React + TypeScript reference app for browsing static D&D 5e-style data and generating simple NPCs. Built for personal / portfolio use — not for commercial distribution of game content.
 
-<!-- Optional screenshot:
-![D&D search app](docs/dnd-screenshot.png)
--->
+<img width="1874" height="899" alt="image" src="https://github.com/user-attachments/assets/42d3f492-d8a7-4ad3-a4b3-1b2f00527474" />
 
 **Live demo:** [https://react-dungeons-and-dragons.netlify.app/](https://react-dungeons-and-dragons.netlify.app/)
 
